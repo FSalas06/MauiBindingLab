@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BindingLab.App/BindingLab.App.csproj" />
+  <Project Path="MyMath.Android.Binding/MyMath.Android.Binding.csproj" />
+  <Project Path="MyMath.iOS.Binding/MyMath.iOS.Binding.csproj" />
+</Solution>

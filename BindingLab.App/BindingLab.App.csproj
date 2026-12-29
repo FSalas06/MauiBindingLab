@@ -69,6 +69,7 @@
 
 	<ItemGroup Condition="$(TargetFramework.Contains('-android'))">
   		<ProjectReference Include="..\MyMath.Android.Binding\MyMath.Android.Binding.csproj" />
+		<ProjectReference Include="..\Shimmer.Android.Binding\Shimmer.Android.Binding.csproj" />
 	</ItemGroup>
 
 	<ItemGroup Condition="$(TargetFramework.Contains('-ios'))">

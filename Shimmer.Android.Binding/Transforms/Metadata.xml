@@ -6,4 +6,14 @@
   This sample removes the method: android.support.v4.content.CursorLoader.loadInBackground:
   <remove-node path="/api/package[@name='android.support.v4.content']/class[@name='CursorLoader']/method[@name='loadInBackground']" />
   -->
+
+  <attr path="/api/package[@name='com.facebook.shimmer']" name="managedName">Facebook.Shimmer</attr>
+
+  <attr path="/api/package[@name='com.facebook.shimmer']/class[@name='ShimmerFrameLayout']/method[@name='onLayout' and count(parameter)=5 and parameter[1][@type='boolean'] and parameter[2][@type='int'] and parameter[3][@type='int'] and parameter[4][@type='int'] and parameter[5][@type='int']]"
+        name="visibility">protected</attr>
+  <!-- <attr path="/api/package[@name='com.facebook.shimmer']/class[@name='Shimmer.AlphaHighlightBuilder']/method[@name='getThis' and count(parameter)=0]"
+        name="managedReturn">Java.Lang.Object</attr>
+  <attr path="/api/package[@name='com.facebook.shimmer']/class[@name='Shimmer.ColorHighlightBuilder']/method[@name='getThis' and count(parameter)=0]"
+        name="managedReturn">Java.Lang.Object</attr> -->
+  
 </metadata>

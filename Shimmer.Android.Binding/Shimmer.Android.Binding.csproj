@@ -16,7 +16,9 @@
   </PropertyGroup>
 
     <ItemGroup>
-      <AndroidMavenLibrary Include="com.facebook.shimmer:shimmer" Version="0.5.0" Bind="true" />
+      <AndroidMavenLibrary Include="com.facebook.shimmer:shimmer"
+                          Version="0.5.0"
+                          Bind="true" />
     </ItemGroup>
 
     <ItemGroup>
